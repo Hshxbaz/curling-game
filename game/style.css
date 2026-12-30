@@ -1,0 +1,27 @@
+/* Arena page around the canvas: dark boards, centred sheet, one help line. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #06121f; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+#stage { width: min(1280px, 100vw); padding: 10px; }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(120, 200, 240, 0.25);
+  cursor: crosshair;
+  touch-action: none;
+}
+#help {
+  margin: 10px 4px 0;
+  text-align: center;
+  color: #8fb8cf;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+}
